@@ -27,5 +27,15 @@
   "item.emeraldsplus.emerald_upgrade.description_2":"§7Anwendbar auf:",
   "item.emeraldsplus.emerald_upgrade.description_3":" §9Diamant-Ausrüstung",
   "item.emeraldsplus.emerald_upgrade.description_4":"§7Zutaten:",
-  "item.emeraldsplus.emerald_upgrade.description_5":" §aSmaragdblock"
+  "item.emeraldsplus.emerald_upgrade.description_5":" §aSmaragdblock",
+  "item.emeraldsplus.emeraldsword.description_0":"§6Wird verwendet, um Kreaturen zu bekämpfen und sich gegen Feinde zu verteidigen",
+  "item.emeraldsplus.emeraldpickaxe.description_0":"§6Wird verwendet, um Stein, Erze und andere harte Blöcke abzubauen",
+  "item.emeraldsplus.emeraldaxe.description_0":"§6Wird verwendet, um Holz zu hacken und Holzblöcke abzubauen",
+  "item.emeraldsplus.emeraldshovel.description_0":"§6Wird verwendet, um Erde, Sand, Kies und ähnliche Blöcke auszugraben",
+  "item.emeraldsplus.emeraldhoe.description_0":"§6Wird verwendet, um den Boden für den Anbau von Feldfrüchten zu bearbeiten",
+  "item.emeraldsplus.emeraldshield.description_0":"§6Wird verwendet, um eingehende Angriffe abzuwehren und Fallschaden zu verhindern",
+  "item.emeraldsplus.emeraldarmor_helmet.description_0":"§6Wird verwendet, um deinen Kopf vor Schaden zu schützen",
+  "item.emeraldsplus.emeraldarmor_chestplate.description_0":"§6Wird verwendet, um deinen Körper vor feindlichen Angriffen zu schützen",
+  "item.emeraldsplus.emeraldarmor_leggings.description_0":"§6Wird verwendet, um deine Beine vor Schaden zu schützen",
+  "item.emeraldsplus.emeraldarmor_boots.description_0":"§6Wird verwendet, um deine Füße vor Fallschaden zu schützen"
 }

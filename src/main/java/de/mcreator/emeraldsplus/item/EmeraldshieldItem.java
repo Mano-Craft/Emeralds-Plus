@@ -19,6 +19,11 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.entity.Entity;
 import org.jspecify.annotations.Nullable;
 
+import net.minecraft.world.item.component.TooltipDisplay;
+import net.minecraft.world.item.TooltipFlag;
+import net.minecraft.network.chat.Component;
+import java.util.function.Consumer;
+
 import java.util.Optional;
 import java.util.List;
 
@@ -44,6 +49,11 @@ public class EmeraldshieldItem extends ShieldItem {
 		super.inventoryTick(itemstack, world, entity, equipmentSlot);
 		if (equipmentSlot == EquipmentSlot.MAINHAND || equipmentSlot == EquipmentSlot.OFFHAND)
 			EmeraldshieldToolInHandTickProcedure.execute(entity);
+	}
+	@Override
+	public void appendHoverText(ItemStack itemstack, Item.TooltipContext context, TooltipDisplay tooltipDisplay, Consumer<Component> componentConsumer, TooltipFlag flag) {
+		super.appendHoverText(itemstack, context, tooltipDisplay, componentConsumer, flag);
+		componentConsumer.accept(Component.translatable("item.emeraldsplus.emeraldshield.description_0"));
 	}
 
 }

@@ -2,12 +2,12 @@
   "layers": {
     "humanoid": [
       {
-        "texture": "emeraldsplus:emerald_layer_1"
+        "texture": "emeraldsplus:emerald"
       }
     ],
     "humanoid_leggings": [
       {
-        "texture": "emeraldsplus:emerald_layer_2"
+        "texture": "emeraldsplus:emerald"
       }
     ]
   }

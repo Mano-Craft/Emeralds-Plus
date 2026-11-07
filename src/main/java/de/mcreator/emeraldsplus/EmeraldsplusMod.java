@@ -37,6 +37,7 @@ public class EmeraldsplusMod implements ModInitializer {
 		// Start of user code block mod constructor
 		// End of user code block mod constructor
 		LOGGER.info("Initializing EmeraldsplusMod");
+		ModSounds.init();
 		EmeraldsplusModTabs.load();
 		EmeraldsplusModItems.load();
 		tick();

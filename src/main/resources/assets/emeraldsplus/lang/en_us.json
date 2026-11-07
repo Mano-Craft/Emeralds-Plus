@@ -27,5 +27,15 @@
   "item.emeraldsplus.emerald_upgrade.description_2":"§7Applies to:",
   "item.emeraldsplus.emerald_upgrade.description_3":" §9Diamond Equipment",
   "item.emeraldsplus.emerald_upgrade.description_4":"§7Ingredients:",
-  "item.emeraldsplus.emerald_upgrade.description_5":" §aEmerald Block"
+  "item.emeraldsplus.emerald_upgrade.description_5":" §aEmerald Block",
+  "item.emeraldsplus.emeraldsword.description_0":"§6Used to fight mobs and defend yourself against enemies",
+  "item.emeraldsplus.emeraldpickaxe.description_0":"§6Used to mine stone, ores, and other hard blocks",
+  "item.emeraldsplus.emeraldaxe.description_0":"§6Used to chop wood and break wooden blocks",
+  "item.emeraldsplus.emeraldshovel.description_0":"§6Used to dig dirt, sand, gravel, and similar blocks",
+  "item.emeraldsplus.emeraldhoe.description_0":"§6Used to till soil for planting crops",
+  "item.emeraldsplus.emeraldshield.description_0":"§6Used to block incoming attacks and prevent fall damage",
+  "item.emeraldsplus.emeraldarmor_helmet.description_0":"§6Used to protect your head from damage",
+  "item.emeraldsplus.emeraldarmor_chestplate.description_0":"§6Used to protect your body from enemy attacks",
+  "item.emeraldsplus.emeraldarmor_leggings.description_0":"§6Used to protect your legs from damage",
+  "item.emeraldsplus.emeraldarmor_boots.description_0":"§6Used to protect your feet from fall damage"
 }

@@ -13,6 +13,11 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.entity.LivingEntity;
 
+import net.minecraft.world.item.component.TooltipDisplay;
+import net.minecraft.world.item.TooltipFlag;
+import net.minecraft.network.chat.Component;
+import java.util.function.Consumer;
+
 import de.mcreator.emeraldsplus.procedures.MultiBreakProcedure;
 import de.mcreator.emeraldsplus.procedures.LuckJobSiteBreakProcedure;
 import de.mcreator.emeraldsplus.procedures.SmeltedProcedure;
@@ -32,5 +37,10 @@ public class EmeraldaxeItem extends AxeItem {
 		SmeltedProcedure.execute(world, pos, blockstate, entity, itemstack);
 		InstaTreeProcedure.execute(world, pos, blockstate, entity, itemstack);
 		return retval;
+	}
+	@Override
+	public void appendHoverText(ItemStack itemstack, Item.TooltipContext context, TooltipDisplay tooltipDisplay, Consumer<Component> componentConsumer, TooltipFlag flag) {
+		super.appendHoverText(itemstack, context, tooltipDisplay, componentConsumer, flag);
+		componentConsumer.accept(Component.translatable("item.emeraldsplus.emeraldaxe.description_0"));
 	}
 }

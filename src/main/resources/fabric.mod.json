@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "emeraldsplus",
-  "version": "3.1.0",
+  "version": "3.2.0",
   "name": "Emeralds plus",
   "description": "This mod adds tons of new features for emeralds.",
   "authors": [
@@ -35,8 +35,8 @@
   ],
   "accessWidener": "META-INF/emeraldsplus.classtweaker",
   "depends": {
-    "fabricloader": ">=0.19.2",
-    "minecraft": "~26.1.2",
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.1",
     "java": ">=25",
     "fabric-api": "*"
   }

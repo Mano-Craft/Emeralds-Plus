@@ -13,6 +13,11 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.core.BlockPos;
 
+import net.minecraft.world.item.component.TooltipDisplay;
+import net.minecraft.world.item.TooltipFlag;
+import net.minecraft.network.chat.Component;
+import java.util.function.Consumer;
+
 import de.mcreator.emeraldsplus.procedures.MultiBreakProcedure;
 
 
@@ -28,5 +33,10 @@ public class EmeraldshovelItem extends ShovelItem {
 		boolean retval = super.mineBlock(itemstack, world, blockstate, pos, entity);
 		MultiBreakProcedure.execute(world, pos, entity, itemstack);
 		return retval;
+	}
+	@Override
+	public void appendHoverText(ItemStack itemstack, Item.TooltipContext context, TooltipDisplay tooltipDisplay, Consumer<Component> componentConsumer, TooltipFlag flag) {
+		super.appendHoverText(itemstack, context, tooltipDisplay, componentConsumer, flag);
+		componentConsumer.accept(Component.translatable("item.emeraldsplus.emeraldshovel.description_0"));
 	}
 }

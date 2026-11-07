@@ -17,6 +17,14 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 
+import net.minecraft.core.particles.BlockParticleOption;
+import net.minecraft.core.particles.ParticleTypes;
+import net.minecraft.sounds.SoundEvent;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.sounds.SoundSource;
+
+import de.mcreator.emeraldsplus.ModSounds;
+
 import java.util.ArrayDeque;
 import java.util.ArrayList;
 import java.util.Deque;
@@ -31,6 +39,7 @@ public class InstaTreeProcedure {
 
 	private static final int MAX_TREE_BLOCKS = 128;
 	private static final int PROXIMITY = 3; // Chebyshev-Abstand, wie weit ein Ast vom letzten Chop abweichen darf
+	private static final SoundEvent INSTA_TREE_SOUND = ModSounds.INSTA_TREE;
 
 	private record ChopTracker(UUID playerId, Block logType, BlockPos lastPos, int count) {}
 
@@ -168,12 +177,18 @@ public class InstaTreeProcedure {
 			BlockEntity blockEntity = targetState.hasBlockEntity() ? serverLevel.getBlockEntity(target) : null;
 			Block.dropResources(targetState, serverLevel, target, blockEntity, entity, itemstack);
 
-			world.levelEvent(2001, target, Block.getId(targetState));
+	serverLevel.sendParticles(
+			new BlockParticleOption(ParticleTypes.BLOCK, targetState),
+			target.getX() + 0.5, target.getY() + 0.5, target.getZ() + 0.5,
+			8, 0.25, 0.25, 0.25, 0.05);
+			
 			world.removeBlock(target, false);
 
 			if (isLog)
 				destroyedLogCount++;
 		}
+
+		world.playSound(null, capturedPos, INSTA_TREE_SOUND, SoundSource.BLOCKS, 1.0F, 1.0F);
 
 		destroyedLogCount *= 4;
 
