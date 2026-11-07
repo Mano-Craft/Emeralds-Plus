@@ -12,6 +12,11 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.core.BlockPos;
 
+import net.minecraft.world.item.component.TooltipDisplay;
+import net.minecraft.world.item.TooltipFlag;
+import net.minecraft.network.chat.Component;
+import java.util.function.Consumer;
+
 import de.mcreator.emeraldsplus.procedures.MultiBreakProcedure;
 import de.mcreator.emeraldsplus.procedures.LuckJobSiteBreakProcedure;
 import de.mcreator.emeraldsplus.procedures.VeinMinerProcedure;
@@ -32,5 +37,12 @@ public class EmeraldsItem extends Item {
 		VeinMinerProcedure.execute(world, pos, blockstate, entity, itemstack);
 		SmeltedProcedure.execute(world, pos, blockstate, entity, itemstack);
 		return retval;
+	}
+
+
+	@Override
+	public void appendHoverText(ItemStack itemstack, Item.TooltipContext context, TooltipDisplay tooltipDisplay, Consumer<Component> componentConsumer, TooltipFlag flag) {
+		super.appendHoverText(itemstack, context, tooltipDisplay, componentConsumer, flag);
+		componentConsumer.accept(Component.translatable("item.emeraldsplus.emeraldpickaxe.description_0"));
 	}
 }
