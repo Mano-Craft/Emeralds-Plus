@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:jungle_sapling"
+    },
+    "title": {
+      "translate": "advancements.timber_again.title"
+    },
+    "description": {
+      "translate": "advancements.timber_again.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "timber_again_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "emeraldsplus:timber"
+}

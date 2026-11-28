@@ -1,0 +1,34 @@
+{
+  "display": {
+    "background": "emeraldsplus:screens/emerald_block",
+    "icon": {
+      "id": "emeraldsplus:emerald_upgrade"
+    },
+    "title": {
+      "translate": "advancements.emeralds_plus.title"
+    },
+    "description": {
+      "translate": "advancements.emeralds_plus.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "emeralds_plus_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:emerald",
+            "count": {
+              "min": 1,
+              "max": 1
+            }
+          }
+        ]
+      }
+    }
+  }
+}

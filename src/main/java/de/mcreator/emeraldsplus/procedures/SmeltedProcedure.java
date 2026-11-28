@@ -22,6 +22,8 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.AABB;
+import net.minecraft.advancements.AdvancementHolder;
+import net.minecraft.server.level.ServerPlayer;
 
 import java.util.List;
 import java.util.Optional;
@@ -73,6 +75,12 @@ public class SmeltedProcedure {
 					ItemStack smeltedStack = resultTemplate.copy();
 					smeltedStack.setCount(resultTemplate.getCount() * drop.getCount());
 					itemEntity.setItem(smeltedStack);
+if (entity instanceof ServerPlayer serverPlayer) {
+    AdvancementHolder advancement = serverLevel.getServer().getAdvancements()
+            .get(Identifier.parse("emeraldsplus:baked_materials"));
+    if (advancement != null)
+        serverPlayer.getAdvancements().award(advancement, "baked_materials_0");
+}
 				});
 			}
 		});
