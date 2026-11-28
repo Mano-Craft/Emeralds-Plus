@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:feather"
+    },
+    "title": {
+      "translate": "advancements.feather_falling.title"
+    },
+    "description": {
+      "translate": "advancements.feather_falling.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "feather_falling_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "emeraldsplus:not_today_gravity"
+}

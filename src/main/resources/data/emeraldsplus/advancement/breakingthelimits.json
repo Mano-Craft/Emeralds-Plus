@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "emeraldsplus:dummy"
+    },
+    "title": {
+      "translate": "advancements.breakingthelimits.title"
+    },
+    "description": {
+      "translate": "advancements.breakingthelimits.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "breakingthelimits_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "emeraldsplus:isntit_emerald_pick"
+}

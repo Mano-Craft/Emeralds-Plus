@@ -16,6 +16,8 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.advancements.AdvancementHolder;
+import net.minecraft.server.level.ServerPlayer;
 
 import net.minecraft.core.particles.BlockParticleOption;
 import net.minecraft.core.particles.ParticleTypes;
@@ -189,7 +191,18 @@ public class InstaTreeProcedure {
 		}
 
 		world.playSound(null, capturedPos, INSTA_TREE_SOUND, SoundSource.BLOCKS, 1.0F, 1.0F);
+String advancementName = switch (level) {
+    case 1 -> "timber";
+    case 2 -> "timber_again";
+    default -> "forest_what_forest";
+};
 
+if (entity instanceof ServerPlayer serverPlayer) {
+    AdvancementHolder advancement = serverLevel.getServer().getAdvancements()
+            .get(Identifier.parse("emeraldsplus:" + advancementName));
+    if (advancement != null)
+        serverPlayer.getAdvancements().award(advancement, advancementName + "_0");
+}
 		destroyedLogCount *= 4;
 
 		if (destroyedLogCount > 0) {

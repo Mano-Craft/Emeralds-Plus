@@ -16,6 +16,10 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 
+import net.minecraft.advancements.AdvancementProgress;
+import net.minecraft.advancements.AdvancementHolder;
+import net.minecraft.server.level.ServerPlayer;
+
 import java.util.ArrayList;
 import java.util.List;
 
@@ -49,11 +53,38 @@ public class MultiBreakProcedure {
 		List<BlockPos> targets = new ArrayList<>();
 
 		switch (level) {
-			case 1 -> targets.add(offset(pos, axisA, axisB, 0, 1, 0));
+			case 1 -> {
+				targets.add(offset(pos, axisA, axisB, 0, 1, 0));
+				
+			if (entity instanceof ServerPlayer _player && _player.level() instanceof ServerLevel _level) {
+				AdvancementHolder _adv = _level.getServer().getAdvancements().get(Identifier.parse("emeraldsplus:breakingthelimits"));
+				if (_adv != null) {
+					AdvancementProgress _ap = _player.getAdvancements().getOrStartProgress(_adv);
+					if (!_ap.isDone()) {
+						for (String criteria : _ap.getRemainingCriteria())
+							_player.getAdvancements().award(_adv, criteria);
+					}
+				}
+			}
+
+			}
+			
 			case 2 -> {
 				targets.add(offset(pos, axisA, axisB, 0, 1, 0));
 				targets.add(offset(pos, axisA, axisB, 1, 0, 0));
 				targets.add(offset(pos, axisA, axisB, 1, 1, 0));
+
+			if (entity instanceof ServerPlayer _player && _player.level() instanceof ServerLevel _level) {
+				AdvancementHolder _adv = _level.getServer().getAdvancements().get(Identifier.parse("emeraldsplus:breaking_mastery"));
+				if (_adv != null) {
+					AdvancementProgress _ap = _player.getAdvancements().getOrStartProgress(_adv);
+					if (!_ap.isDone()) {
+						for (String criteria : _ap.getRemainingCriteria())
+							_player.getAdvancements().award(_adv, criteria);
+					}
+				}
+			}
+
 			}
 			case 3 -> {
 				for (int a = -1; a <= 1; a++)
@@ -62,6 +93,18 @@ public class MultiBreakProcedure {
 							continue;
 						targets.add(offset(pos, axisA, axisB, a, d, 0));
 					}
+					
+			if (entity instanceof ServerPlayer _player && _player.level() instanceof ServerLevel _level) {
+				AdvancementHolder _adv = _level.getServer().getAdvancements().get(Identifier.parse("emeraldsplus:expert_excavator"));
+				if (_adv != null) {
+					AdvancementProgress _ap = _player.getAdvancements().getOrStartProgress(_adv);
+					if (!_ap.isDone()) {
+						for (String criteria : _ap.getRemainingCriteria())
+							_player.getAdvancements().award(_adv, criteria);
+					}
+				}
+			}
+			
 			}
 			case 4 -> {
 				for (int a = 0; a <= 1; a++)
@@ -71,6 +114,18 @@ public class MultiBreakProcedure {
 								continue;
 							targets.add(offset(pos, axisA, axisB, a, d, b));
 						}
+
+			if (entity instanceof ServerPlayer _player && _player.level() instanceof ServerLevel _level) {
+				AdvancementHolder _adv = _level.getServer().getAdvancements().get(Identifier.parse("emeraldsplus:masterof_destruction"));
+				if (_adv != null) {
+					AdvancementProgress _ap = _player.getAdvancements().getOrStartProgress(_adv);
+					if (!_ap.isDone()) {
+						for (String criteria : _ap.getRemainingCriteria())
+							_player.getAdvancements().award(_adv, criteria);
+					}
+				}
+			}
+						
 			}
 			case 5 -> {
 				for (int a = -1; a <= 1; a++)
@@ -80,6 +135,18 @@ public class MultiBreakProcedure {
 								continue;
 							targets.add(offset(pos, axisA, axisB, a, d, b));
 						}
+
+			if (entity instanceof ServerPlayer _player && _player.level() instanceof ServerLevel _level) {
+				AdvancementHolder _adv = _level.getServer().getAdvancements().get(Identifier.parse("emeraldsplus:the_ultimate_breaker"));
+				if (_adv != null) {
+					AdvancementProgress _ap = _player.getAdvancements().getOrStartProgress(_adv);
+					if (!_ap.isDone()) {
+						for (String criteria : _ap.getRemainingCriteria())
+							_player.getAdvancements().award(_adv, criteria);
+					}
+				}
+			}
+						
 			}
 			default -> {
 				return;

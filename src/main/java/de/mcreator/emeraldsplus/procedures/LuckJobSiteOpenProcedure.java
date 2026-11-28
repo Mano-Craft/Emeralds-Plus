@@ -17,6 +17,8 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.item.enchantment.EnchantmentHelper;
 import net.minecraft.world.level.Level;
+import net.minecraft.advancements.AdvancementHolder;
+import net.minecraft.server.level.ServerPlayer;
 
 import net.fabricmc.fabric.api.event.player.UseEntityCallback;
 
@@ -95,5 +97,11 @@ public class LuckJobSiteOpenProcedure {
 		int amplifier = Math.max(0, tracked.toolLevel() - 1);
 
 		p.addEffect(new MobEffectInstance(MobEffects.HERO_OF_THE_VILLAGE, durationTicks, amplifier));
+if (p instanceof ServerPlayer serverPlayer) {
+	AdvancementHolder advancement = serverLevel.getServer().getAdvancements()
+			.get(Identifier.parse("emeraldsplus:a_good_business"));
+	if (advancement != null)
+		serverPlayer.getAdvancements().award(advancement, "a_good_business_0");
+}
 	}
 }

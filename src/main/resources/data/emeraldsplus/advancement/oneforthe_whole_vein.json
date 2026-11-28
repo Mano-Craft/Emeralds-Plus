@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:deepslate_emerald_ore"
+    },
+    "title": {
+      "translate": "advancements.oneforthe_whole_vein.title"
+    },
+    "description": {
+      "translate": "advancements.oneforthe_whole_vein.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "oneforthe_whole_vein_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "emeraldsplus:isntit_emerald_pick"
+}

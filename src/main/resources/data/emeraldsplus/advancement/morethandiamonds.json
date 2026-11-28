@@ -1,0 +1,94 @@
+{
+  "display": {
+    "icon": {
+      "id": "emeraldsplus:emeraldarmor_helmet"
+    },
+    "title": {
+      "translate": "advancements.morethandiamonds.title"
+    },
+    "description": {
+      "translate": "advancements.morethandiamonds.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "morethandiamonds_0": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "emeraldsplus:emerald_shield_cr"
+      }
+    },
+    "morethandiamonds_1": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "emeraldsplus:emeraldarmorcr"
+      }
+    },
+    "morethandiamonds_2": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "emeraldsplus:emeraldarmorcr_2"
+      }
+    },
+    "morethandiamonds_3": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "emeraldsplus:emeraldarmorcr_3"
+      }
+    },
+    "morethandiamonds_4": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "emeraldsplus:emeraldarmorcr_4"
+      }
+    },
+    "morethandiamonds_5": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "emeraldsplus:emeraldaxecr"
+      }
+    },
+    "morethandiamonds_6": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "emeraldsplus:emeraldhoecr"
+      }
+    },
+    "morethandiamonds_7": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "emeraldsplus:emeraldpickaxe"
+      }
+    },
+    "morethandiamonds_8": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "emeraldsplus:emeraldshovelcr"
+      }
+    },
+    "morethandiamonds_9": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "emeraldsplus:emeraldswordcr"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "morethandiamonds_0",
+      "morethandiamonds_1",
+      "morethandiamonds_2",
+      "morethandiamonds_3",
+      "morethandiamonds_4",
+      "morethandiamonds_5",
+      "morethandiamonds_6",
+      "morethandiamonds_7",
+      "morethandiamonds_8",
+      "morethandiamonds_9"
+    ]
+  ],
+  "parent": "emeraldsplus:duper"
+}

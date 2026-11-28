@@ -22,6 +22,7 @@ Emerald equipment is balanced to be **stronger than Diamond** but **slightly wea
 - 🔨 Emerald Upgrade Smithing Template
 - 🏘️ Village Loot Integration
 - ⚖️ Balanced progression between Diamond and Netherite
+- 🏆 Achievments for Mod milestones
 
 ---
 
@@ -320,7 +321,6 @@ An iron golem does 20% less damage per enchanted armor piece so if you have your
 | Emerald Spear | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Bugfixes | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Minecraft 26.4 Support | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Changes for Vein Miner | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Custom Achievements | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Add Tooltip for Items | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Bugfixes for Insta Tree | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |

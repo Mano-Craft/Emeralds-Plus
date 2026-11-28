@@ -19,6 +19,6 @@ public class DeletedummyProcedure {
 			_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
 		}
 		if (entity instanceof ServerPlayer _player)
-			_player.sendSystemMessage(Component.literal("§cYou got an item which is not made to use , because of that it got removed out of you inventory"), false);
+			_player.sendSystemMessage(Component.translatable("delete.dummy.item.message"), false);
 	}
 }

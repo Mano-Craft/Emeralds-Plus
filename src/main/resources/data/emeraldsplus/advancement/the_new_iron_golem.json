@@ -1,0 +1,127 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:pillager_spawn_egg"
+    },
+    "title": {
+      "translate": "advancements.the_new_iron_golem.title"
+    },
+    "description": {
+      "translate": "advancements.the_new_iron_golem.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "hurt_head": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "equipment": {
+                "head": {
+                  "predicates": {
+                    "minecraft:enchantments": [
+                      { "enchantments": "emeraldsplus:village_protection" }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "damage": {
+          "source_entity": { "type": "#emeraldsplus:village_enemies" },
+          "taken": { "min": 0.01 }
+        }
+      }
+    },
+    "hurt_chest": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "equipment": {
+                "chest": {
+                  "predicates": {
+                    "minecraft:enchantments": [
+                      { "enchantments": "emeraldsplus:village_protection" }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "damage": {
+          "source_entity": { "type": "#emeraldsplus:village_enemies" },
+          "taken": { "min": 0.01 }
+        }
+      }
+    },
+    "hurt_legs": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "equipment": {
+                "legs": {
+                  "predicates": {
+                    "minecraft:enchantments": [
+                      { "enchantments": "emeraldsplus:village_protection" }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "damage": {
+          "source_entity": { "type": "#emeraldsplus:village_enemies" },
+          "taken": { "min": 0.01 }
+        }
+      }
+    },
+    "hurt_feet": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "equipment": {
+                "feet": {
+                  "predicates": {
+                    "minecraft:enchantments": [
+                      { "enchantments": "emeraldsplus:village_protection" }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "damage": {
+          "source_entity": { "type": "#emeraldsplus:village_enemies" },
+          "taken": { "min": 0.01 }
+        }
+      }
+    }
+  },
+  "requirements": [
+    ["hurt_head", "hurt_chest", "hurt_legs", "hurt_feet"]
+  ],
+  "parent": "emeraldsplus:a_new_chapter"
+}

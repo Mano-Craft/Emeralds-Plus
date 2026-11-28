@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:vindicator_spawn_egg"
+    },
+    "title": {
+      "translate": "advancements.abetter_iron_golem.title"
+    },
+    "description": {
+      "translate": "advancements.abetter_iron_golem.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "abetter_iron_golem_0": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "player": {
+          "equipment": {
+            "mainhand": {
+              "predicates": {
+                "minecraft:enchantments": [
+                  { "enchantments": "emeraldsplus:village_protector" }
+                ]
+              }
+            }
+          }
+        },
+        "entity": {
+          "type": "#emeraldsplus:village_enemies"
+        }
+      }
+    }
+  },
+  "parent": "emeraldsplus:emerald_sword_av"
+}

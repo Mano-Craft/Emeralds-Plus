@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "emeraldsplus:dummy"
+    },
+    "title": {
+      "translate": "advancements.expert_excavator.title"
+    },
+    "description": {
+      "translate": "advancements.expert_excavator.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "expert_excavator_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "emeraldsplus:breaking_mastery"
+}

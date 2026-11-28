@@ -14,6 +14,9 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.CropBlock;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.advancements.AdvancementHolder;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.server.level.ServerPlayer;
 
 public class FastFarmProcedure {
 	public static void execute(Level world, BlockPos pos, BlockState blockstate, LivingEntity entity, ItemStack itemstack) {
@@ -42,7 +45,15 @@ public class FastFarmProcedure {
 			default -> 0.0f;
 		};
 
-		if (chance > 0 && entity.getRandom().nextFloat() < chance)
-			Block.popResource(world, pos, new ItemStack(Items.BONE));
+if (chance > 0 && entity.getRandom().nextFloat() < chance) {
+    Block.popResource(world, pos, new ItemStack(Items.BONE));
+
+    if (entity instanceof ServerPlayer serverPlayer && world instanceof ServerLevel serverLevel) {
+        AdvancementHolder advancement = serverLevel.getServer().getAdvancements()
+                .get(Identifier.parse("emeraldsplus:bone_appetit"));
+        if (advancement != null)
+            serverPlayer.getAdvancements().award(advancement, "bone_appetit_0");
+    }
+}
 	}
 }
