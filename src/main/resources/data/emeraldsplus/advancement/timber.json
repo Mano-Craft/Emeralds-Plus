@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:oak_sapling"
+    },
+    "title": {
+      "translate": "advancements.timber.title"
+    },
+    "description": {
+      "translate": "advancements.timber.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "timber_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "emeraldsplus:emerald_axe_av"
+}

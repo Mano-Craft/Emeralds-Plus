@@ -1,0 +1,76 @@
+{
+  "display": {
+    "icon": {
+      "id": "emeraldsplus:emeraldarmor_chestplate"
+    },
+    "title": {
+      "translate": "advancements.covermein_emeralds.title"
+    },
+    "description": {
+      "translate": "advancements.covermein_emeralds.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "covermein_emeralds_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "emeraldsplus:emeraldarmor_helmet",
+            "count": {
+              "min": 1,
+              "max": 1
+            }
+          }
+        ]
+      }
+    },
+    "covermein_emeralds_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "emeraldsplus:emeraldarmor_chestplate",
+            "count": {
+              "min": 1,
+              "max": 1
+            }
+          }
+        ]
+      }
+    },
+    "covermein_emeralds_2": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "emeraldsplus:emeraldarmor_leggings",
+            "count": {
+              "min": 1,
+              "max": 1
+            }
+          }
+        ]
+      }
+    },
+    "covermein_emeralds_3": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "emeraldsplus:emeraldarmor_boots",
+            "count": {
+              "min": 1,
+              "max": 1
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "emeraldsplus:a_new_chapter"
+}
