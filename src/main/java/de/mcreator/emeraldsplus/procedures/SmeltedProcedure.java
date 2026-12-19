@@ -75,12 +75,12 @@ public class SmeltedProcedure {
 					ItemStack smeltedStack = resultTemplate.copy();
 					smeltedStack.setCount(resultTemplate.getCount() * drop.getCount());
 					itemEntity.setItem(smeltedStack);
-if (entity instanceof ServerPlayer serverPlayer) {
-    AdvancementHolder advancement = serverLevel.getServer().getAdvancements()
-            .get(Identifier.parse("emeraldsplus:baked_materials"));
-    if (advancement != null)
-        serverPlayer.getAdvancements().award(advancement, "baked_materials_0");
-}
+					if (entity instanceof ServerPlayer serverPlayer) {
+ 					   AdvancementHolder advancement = serverLevel.getServer().getAdvancements()
+ 					           .get(Identifier.parse("emeraldsplus:baked_materials"));
+ 					   if (advancement != null)
+   					     serverPlayer.getAdvancements().award(advancement, "baked_materials_0");
+					}
 				});
 			}
 		});

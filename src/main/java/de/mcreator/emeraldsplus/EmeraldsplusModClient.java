@@ -9,15 +9,17 @@ import net.minecraft.world.item.enchantment.ItemEnchantments;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.Identifier;
 
-import de.mcreator.emeraldsplus.init.EmeraldsplusModArmorModels;
+import net.minecraft.client.renderer.special.SpecialModelRenderers;
+import de.mcreator.emeraldsplus.client.renderer.EmeraldShieldRenderer;
 
 @Environment(EnvType.CLIENT)
 public class EmeraldsplusModClient implements ClientModInitializer {
 	@Override
 	public void onInitializeClient() {
 		// Start of user code block mod constructor
+		SpecialModelRenderers.ID_MAPPER.put(EmeraldShieldRenderer.ID,
+		EmeraldShieldRenderer.Unbaked.MAP_CODEC);
 		// End of user code block mod constructor
-		EmeraldsplusModArmorModels.clientLoad();
 		// Start of user code block mod init
 		// End of user code block mod init
 	}

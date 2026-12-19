@@ -98,5 +98,21 @@
   "advancements.timber_again.descr":"Fälle mit Stufe 2 von Holzfäller einen Baum",
   "advancements.forest_what_forest.title":"Wald? Welcher Wald?",
   "advancements.forest_what_forest.descr":"Fälle mit Stufe 3 von Holzfäller einen Baum",
-  "delete.dummy.item.message":"§cDu hast einen Gegenstand erhalten, der nicht zur Verwendung gedacht ist. Deshalb wurde er aus deinem Inventar entfernt"
+  "delete.dummy.item.message":"§cDu hast einen Gegenstand erhalten, der nicht zur Verwendung gedacht ist. Deshalb wurde er aus deinem Inventar entfernt",
+  "item.emeraldsplus.emeraldshield.white": "Weißer Smaragd Schild",
+  "item.emeraldsplus.emeraldshield.orange": "Oranger Smaragd Schild",
+  "item.emeraldsplus.emeraldshield.magenta": "Magenta Smaragd Schild",
+  "item.emeraldsplus.emeraldshield.light_blue": "Hellblauer Smaragd Schild",
+  "item.emeraldsplus.emeraldshield.yellow": "Gelber Smaragd Schild",
+  "item.emeraldsplus.emeraldshield.lime": "Hellgrüner Smaragd Schild",
+  "item.emeraldsplus.emeraldshield.pink": "Rosa Smaragd Schild",
+  "item.emeraldsplus.emeraldshield.gray": "Grauer Smaragd Schild",
+  "item.emeraldsplus.emeraldshield.light_gray": "Hellgrauer Smaragd Schild",
+  "item.emeraldsplus.emeraldshield.cyan": "Türkiser Smaragd Schild",
+  "item.emeraldsplus.emeraldshield.purple": "Violetter Smaragd Schild",
+  "item.emeraldsplus.emeraldshield.blue": "Blauer Smaragd Schild",
+  "item.emeraldsplus.emeraldshield.brown": "Brauner Smaragd Schild",
+  "item.emeraldsplus.emeraldshield.green": "Grüner Smaragd Schild",
+  "item.emeraldsplus.emeraldshield.red": "Roter Smaragd Schild",
+  "item.emeraldsplus.emeraldshield.black": "Schwarzer Smaragd Schild"
 }

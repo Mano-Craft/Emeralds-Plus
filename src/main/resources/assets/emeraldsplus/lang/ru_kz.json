@@ -98,5 +98,21 @@
   "advancements.timber_again.descr":"Используйте «Мгновенное дерево» 2 уровня, чтобы срубить дерево",
   "advancements.forest_what_forest.title":"Лес? Какой лес?",
   "advancements.forest_what_forest.descr":"Используйте «Мгновенное дерево» 3 уровня, чтобы срубить дерево",
-  "delete.dummy.item.message":"§cВы получили предмет, не предназначенный для использования, поэтому он был удалён из вашего инвентаря"
+  "delete.dummy.item.message":"§cВы получили предмет, не предназначенный для использования, поэтому он был удалён из вашего инвентаря",
+  "item.emeraldsplus.emeraldshield.white": "Белый изумрудный щит",
+  "item.emeraldsplus.emeraldshield.orange": "Оранжевый изумрудный щит",
+  "item.emeraldsplus.emeraldshield.magenta": "Пурпурный изумрудный щит",
+  "item.emeraldsplus.emeraldshield.light_blue": "Голубой изумрудный щит",
+  "item.emeraldsplus.emeraldshield.yellow": "Жёлтый изумрудный щит",
+  "item.emeraldsplus.emeraldshield.lime": "Лаймовый изумрудный щит",
+  "item.emeraldsplus.emeraldshield.pink": "Розовый изумрудный щит",
+  "item.emeraldsplus.emeraldshield.gray": "Серый изумрудный щит",
+  "item.emeraldsplus.emeraldshield.light_gray": "Светло-серый изумрудный щит",
+  "item.emeraldsplus.emeraldshield.cyan": "Бирюзовый изумрудный щит",
+  "item.emeraldsplus.emeraldshield.purple": "Фиолетовый изумрудный щит",
+  "item.emeraldsplus.emeraldshield.blue": "Синий изумрудный щит",
+  "item.emeraldsplus.emeraldshield.brown": "Коричневый изумрудный щит",
+  "item.emeraldsplus.emeraldshield.green": "Зелёный изумрудный щит",
+  "item.emeraldsplus.emeraldshield.red": "Красный изумрудный щит",
+  "item.emeraldsplus.emeraldshield.black": "Чёрный изумрудный щит"
 }

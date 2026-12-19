@@ -98,5 +98,21 @@
   "advancements.timber_again.descr":"Utilisez le niveau 2 d'Arbre instantané pour abattre un arbre",
   "advancements.forest_what_forest.title":"Une forêt ? Quelle forêt ?",
   "advancements.forest_what_forest.descr":"Utilisez le niveau 3 d'Arbre instantané pour abattre un arbre",
-  "delete.dummy.item.message":"§cVous avez reçu un objet qui n'est pas destiné à être utilisé, il a donc été retiré de votre inventaire"
+  "delete.dummy.item.message":"§cVous avez reçu un objet qui n'est pas destiné à être utilisé, il a donc été retiré de votre inventaire",
+  "item.emeraldsplus.emeraldshield.white": "Bouclier d'émeraude blanc",
+  "item.emeraldsplus.emeraldshield.orange": "Bouclier d'émeraude orange",
+  "item.emeraldsplus.emeraldshield.magenta": "Bouclier d'émeraude magenta",
+  "item.emeraldsplus.emeraldshield.light_blue": "Bouclier d'émeraude bleu clair",
+  "item.emeraldsplus.emeraldshield.yellow": "Bouclier d'émeraude jaune",
+  "item.emeraldsplus.emeraldshield.lime": "Bouclier d'émeraude vert clair",
+  "item.emeraldsplus.emeraldshield.pink": "Bouclier d'émeraude rose",
+  "item.emeraldsplus.emeraldshield.gray": "Bouclier d'émeraude gris",
+  "item.emeraldsplus.emeraldshield.light_gray": "Bouclier d'émeraude gris clair",
+  "item.emeraldsplus.emeraldshield.cyan": "Bouclier d'émeraude cyan",
+  "item.emeraldsplus.emeraldshield.purple": "Bouclier d'émeraude violet",
+  "item.emeraldsplus.emeraldshield.blue": "Bouclier d'émeraude bleu",
+  "item.emeraldsplus.emeraldshield.brown": "Bouclier d'émeraude marron",
+  "item.emeraldsplus.emeraldshield.green": "Bouclier d'émeraude vert",
+  "item.emeraldsplus.emeraldshield.red": "Bouclier d'émeraude rouge",
+  "item.emeraldsplus.emeraldshield.black": "Bouclier d'émeraude noir"
 }

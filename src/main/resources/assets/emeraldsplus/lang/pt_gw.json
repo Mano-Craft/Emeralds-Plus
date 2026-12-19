@@ -98,5 +98,21 @@
   "advancements.timber_again.descr":"Usa o nível 2 de Árvore Instantânea para derrubar uma árvore",
   "advancements.forest_what_forest.title":"Floresta? Que Floresta?",
   "advancements.forest_what_forest.descr":"Usa o nível 3 de Árvore Instantânea para derrubar uma árvore",
-  "delete.dummy.item.message":"§cRecebeste um item que não foi feito para ser usado, por isso foi removido do teu inventário"
+  "delete.dummy.item.message":"§cRecebeste um item que não foi feito para ser usado, por isso foi removido do teu inventário",
+  "item.emeraldsplus.emeraldshield.white": "Escudo de Esmeralda Branco",
+  "item.emeraldsplus.emeraldshield.orange": "Escudo de Esmeralda Laranja",
+  "item.emeraldsplus.emeraldshield.magenta": "Escudo de Esmeralda Magenta",
+  "item.emeraldsplus.emeraldshield.light_blue": "Escudo de Esmeralda Azul-Claro",
+  "item.emeraldsplus.emeraldshield.yellow": "Escudo de Esmeralda Amarelo",
+  "item.emeraldsplus.emeraldshield.lime": "Escudo de Esmeralda Verde-Lima",
+  "item.emeraldsplus.emeraldshield.pink": "Escudo de Esmeralda Rosa",
+  "item.emeraldsplus.emeraldshield.gray": "Escudo de Esmeralda Cinzento",
+  "item.emeraldsplus.emeraldshield.light_gray": "Escudo de Esmeralda Cinzento-Claro",
+  "item.emeraldsplus.emeraldshield.cyan": "Escudo de Esmeralda Cíano",
+  "item.emeraldsplus.emeraldshield.purple": "Escudo de Esmeralda Roxo",
+  "item.emeraldsplus.emeraldshield.blue": "Escudo de Esmeralda Azul",
+  "item.emeraldsplus.emeraldshield.brown": "Escudo de Esmeralda Castanho",
+  "item.emeraldsplus.emeraldshield.green": "Escudo de Esmeralda Verde",
+  "item.emeraldsplus.emeraldshield.red": "Escudo de Esmeralda Vermelho",
+  "item.emeraldsplus.emeraldshield.black": "Escudo de Esmeralda Preto"
 }

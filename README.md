@@ -10,7 +10,7 @@ Emerald equipment is balanced to be **stronger than Diamond** but **slightly wea
 
 ##  🔧 Building the Mod on his own
 
-- If You want to build the mod and change it for yourselfes use.You have to download [The Source Code](https://github.com/Mano-Craft/Emeralds-plus) for the version you want to change.Then You have to open the project in the program you use to code.And if you are finished with coding do ``gradle build`` and try playing the mod(The Source code is only for version 26.1.x).
+- If You want to build the mod and change it for yourselfes use.You have to download [The Source Code](https://github.com/Mano-Craft/Emeralds-plus) for the version you want to change.Then You have to open the project in the program you use to code.And if you are finished with coding do ``gradle build`` and try playing the mod.
 - If you only want to change the textures just download the [default texture pack](https://modrinth.com/resourcepack/emeraldsplusdefaulttexturepack) and change there textures.I recomment to use the same mod version as the texture pack
 
 ---
@@ -320,7 +320,7 @@ An iron golem does 20% less damage per enchanted armor piece so if you have your
 | Emerald Nautilus Armor | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Emerald Spear | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Bugfixes | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Minecraft 26.4 Support | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Minecraft 26.4 Support | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Custom Achievements | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Add Tooltip for Items | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Bugfixes for Insta Tree | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
