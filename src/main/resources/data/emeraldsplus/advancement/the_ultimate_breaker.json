@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "emeraldsplus:dummy"
+    },
+    "title": {
+      "translate": "advancements.the_ultimate_breaker.title"
+    },
+    "description": {
+      "translate": "advancements.the_ultimate_breaker.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "the_ultimate_breaker_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "emeraldsplus:masterof_destruction"
+}
