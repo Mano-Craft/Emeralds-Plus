@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "emeraldsplus:dummy"
+    },
+    "title": {
+      "translate": "advancements.breaking_mastery.title"
+    },
+    "description": {
+      "translate": "advancements.breaking_mastery.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "breaking_mastery_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "emeraldsplus:breakingthelimits"
+}

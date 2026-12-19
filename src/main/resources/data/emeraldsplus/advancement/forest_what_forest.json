@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:dark_oak_sapling"
+    },
+    "title": {
+      "translate": "advancements.forest_what_forest.title"
+    },
+    "description": {
+      "translate": "advancements.forest_what_forest.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "forest_what_forest_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "emeraldsplus:timber_again"
+}

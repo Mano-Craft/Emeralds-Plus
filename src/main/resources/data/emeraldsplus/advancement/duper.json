@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "id": "emeraldsplus:emerald_upgrade"
+    },
+    "title": {
+      "translate": "advancements.duper.title"
+    },
+    "description": {
+      "translate": "advancements.duper.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "duper_0": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "emeraldsplus:emeralsupgradecr"
+      }
+    },
+    "duper_1": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "emeraldsplus:emeralsupgradecr_2"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "duper_0",
+      "duper_1"
+    ]
+  ],
+  "parent": "emeraldsplus:a_greener_future"
+}
